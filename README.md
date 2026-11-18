@@ -1,4 +1,4 @@
-# Catalogue des applications Ender — alpha.16
+# Catalogue des applications Ender — alpha.17
 
 Chaque application est un projet indépendant. Les quatorze démonstrations sont sous D:/『Aide』 Demo ; le squelette reste dans D:/Php-Ender-SkeletonWeb. Ce catalogue ne possède ni source applicative, ni manifeste Composer, ni vendor commun.
 
@@ -28,4 +28,4 @@ Le modèle resources/configuration.initial.json sert uniquement à l'installatio
 
 Démonstrations locales lorsque leurs serveurs sont démarrés : [Web FR/EN](http://127.0.0.1:8080/), [MySQL](http://127.0.0.1:8081/) et [SQLite](http://127.0.0.1:8082/). Chaque README contient ses commandes de démarrage.
 
-[Rapport de validation alpha.16](../Php-Ender-Documentation/VALIDATION-ALPHA16.md)
+[Rapport de validation alpha.17](../Php-Ender-Documentation/VALIDATION-ALPHA17.md)
