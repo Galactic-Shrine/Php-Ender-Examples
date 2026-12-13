@@ -10,7 +10,6 @@ Chaque application est un projet indépendant. Les quatorze démonstrations sont
 | [Php-Ender-DemoMySQL](<../『Aide』 Demo/Php-Ender-DemoMySQL/README.md>) | web | MySQL |
 | [Php-Ender-DemoSQLite](<../『Aide』 Demo/Php-Ender-DemoSQLite/README.md>) | web | SQLite |
 | [Php-Ender-DemoConsole](<../『Aide』 Demo/Php-Ender-DemoConsole/README.md>) | cli | JSON |
-| [Php-Ender-DemoPlugins](<../『Aide』 Demo/Php-Ender-DemoPlugins/README.md>) | cli | JSON |
 | [Php-Ender-DemoRateLimiter](<../『Aide』 Demo/Php-Ender-DemoRateLimiter/README.md>) | cli | JSON |
 | [Php-Ender-DemoSecurity](<../『Aide』 Demo/Php-Ender-DemoSecurity/README.md>) | cli | JSON |
 | [Php-Ender-DemoWorker](<../『Aide』 Demo/Php-Ender-DemoWorker/README.md>) | cli | JSON |
