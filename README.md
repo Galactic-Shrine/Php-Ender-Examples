@@ -1,30 +1,40 @@
-# Catalogue des applications Ender — alpha.17
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Chaque application est un projet indépendant. Les quatorze démonstrations sont sous D:/『Aide』 Demo ; le squelette reste dans D:/Php-Ender-SkeletonWeb. Ce catalogue ne possède ni source applicative, ni manifeste Composer, ni vendor commun.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender Examples</h1>
 
-| Projet | Profil | Configuration par défaut |
-| --- | --- | --- |
-| [Php-Ender-SkeletonWeb](<../Php-Ender-SkeletonWeb/README.md>) | web | JSON |
-| [Php-Ender-DemoWeb](<../『Aide』 Demo/Php-Ender-DemoWeb/README.md>) | web | JSON |
-| [Php-Ender-DemoApi](<../『Aide』 Demo/Php-Ender-DemoApi/README.md>) | api | JSON |
-| [Php-Ender-DemoMySQL](<../『Aide』 Demo/Php-Ender-DemoMySQL/README.md>) | web | MySQL |
-| [Php-Ender-DemoSQLite](<../『Aide』 Demo/Php-Ender-DemoSQLite/README.md>) | web | SQLite |
-| [Php-Ender-DemoConsole](<../『Aide』 Demo/Php-Ender-DemoConsole/README.md>) | cli | JSON |
-| [Php-Ender-DemoRateLimiter](<../『Aide』 Demo/Php-Ender-DemoRateLimiter/README.md>) | cli | JSON |
-| [Php-Ender-DemoSecurity](<../『Aide』 Demo/Php-Ender-DemoSecurity/README.md>) | cli | JSON |
-| [Php-Ender-DemoWorker](<../『Aide』 Demo/Php-Ender-DemoWorker/README.md>) | cli | JSON |
-| [Php-Ender-DemoSQLiteMessenger](<../『Aide』 Demo/Php-Ender-DemoSQLiteMessenger/README.md>) | cli | JSON |
-| [Php-Ender-DemoStorageMigration](<../『Aide』 Demo/Php-Ender-DemoStorageMigration/README.md>) | cli | JSON |
-| [Php-Ender-DemoHttpMiddleware](<../『Aide』 Demo/Php-Ender-DemoHttpMiddleware/README.md>) | api | JSON |
-| [Php-Ender-DemoHttpSecurity](<../『Aide』 Demo/Php-Ender-DemoHttpSecurity/README.md>) | api | JSON |
-| [Php-Ender-DemoDotEnv](<../『Aide』 Demo/Php-Ender-DemoDotEnv/README.md>) | cli | JSON |
+<p align="center"><strong>Nom court</strong> Ender Examples<br />
+<strong>Acronyme</strong> G.S.E.E.<br />
+<strong>Langage des exemples</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 et 8.5<br />
+<strong>Dépôt</strong> Php-Ender-Examples</p>
 
-La colonne indique où sont conservés les paramètres, modules, services, commandes et routes de l'application. Le stockage métier dépend du scénario : notes Doctrine pour les deux applications SQL, file de messages SQLite pour DemoSQLiteMessenger, etc. Le choix JSON par défaut de la configuration ne limite pas ces usages.
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-Les quatre backends MySQL, SQLite, JSON et YAML sont pris en charge. Les backends SQL nécessitent ender/doctrine-dbal et le pilote PDO correspondant ; YAML nécessite ext-yaml. Voir [APPLICATIONS.md](../Php-Ender-Documentation/APPLICATIONS.md) pour initialiser ou transférer une configuration.
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-Le modèle resources/configuration.initial.json sert uniquement à l'installation explicite. Aucune application ne charge des fichiers PHP de configuration au démarrage. Les anciennes configurations sont conservées dans Php-Ender-Workspace/var/alpha15-config-retired ; les anciens exemples restent archivés dans var/alpha14-examples.
+<p align="center">Ender Examples oriente les développeurs vers le squelette Web et les treize démonstrations indépendantes d’Ender. Chaque application possède son propre dépôt, ses dépendances et sa configuration. <a href="GUIDE.md">Liste des applications</a>. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-Démonstrations locales lorsque leurs serveurs sont démarrés : [Web FR/EN](http://127.0.0.1:8080/), [MySQL](http://127.0.0.1:8081/) et [SQLite](http://127.0.0.1:8082/). Chaque README contient ses commandes de démarrage.
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 
-[Rapport de validation alpha.17](../Php-Ender-Documentation/VALIDATION-ALPHA17.md)
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-Examples/commits?author=GsKizuna" title="Documentation">📖 Documentation</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+<h2 align="center">Licence</h2>
+
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
